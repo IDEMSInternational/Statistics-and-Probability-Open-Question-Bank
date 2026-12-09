@@ -1,8 +1,16 @@
-GOAL (non-negotiable): Recall/classify: the student recognises the definition of external validity (applicability of results to other contexts) and distinguishes it from internal validity.
-STRUCTURE (non-negotiable): Single part, single-answer multiple choice (radio) with three options: A. Control within the experiment; B. Applicability of results to other contexts (correct); C. Number of treatments. Built the same way as Module-1/q01 (same layout, input type, option handling, marks and feedback style), with a single-node PRT only.
-RANDOMIZATION (negotiable): Follow q01: use the same option-order approach as q01 (shuffle if q01 shuffles, fixed order if it does not). The correct answer is the option "Applicability of results to other contexts".
-ANSWER TESTS (negotiable): One PRT with a single node: full marks for the correct option, 0 for any other. No per-option branches and no hints on wrong answers.
-FEEDBACK (negotiable): No hints on the wrong options. All feedback sits in the single PRT, as in q01. Worked solution: "External validity is about whether results still hold outside the experiment, in real-world conditions. Control within the experiment is internal validity." Silent marks: allowed.
+GOAL (non-negotiable): Recall/classify. The student identifies the definition of external validity (applicability of results to other contexts) and distinguishes it from internal validity.
+
+STRUCTURE (non-negotiable): One part. Single-answer radio input with three options: A. Control within the experiment; B. Applicability of results to other contexts; C. Number of treatments. B is correct. One PRT with a single node; all feedback lives in that PRT. No hints attached to the wrong options. Layout, input type and settings should follow q01 (Module-1/q01*.xml) in the same bank where the Author can read it; if it cannot, use plain defaults.
+
+RANDOMIZATION (negotiable): Not decided yet. Awaiting what q01 does (shuffle or fixed order); q02 should match q01.
+
+ANSWER TESTS (negotiable): Single node: the selected option is the correct one (B). Full marks only for B; the other two get 0. Form only: allowed.
+
+FEEDBACK (negotiable): In the single PRT node. Correct: confirm and explain that external validity is whether results still hold outside the experiment, in real-world conditions. Wrong: the same explanation, noting that control within the experiment is internal validity. Whether the text is shown for right answers too is to be confirmed. The worked solution uses the user's "Why" text. Silent marks: allowed (no per-option hints).
+
 PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): Authoring/Inputs/Multiple_choice_input.md
+
+REFERENCE POINTERS (optional):
+Authoring/Inputs/Multiple_choice_input.md
+
 ADDITIONAL LANGUAGES (optional): (none)
