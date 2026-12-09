@@ -1,9 +1,8 @@
-GOAL (non-negotiable): Recall/classify: the student identifies the definition of external validity (applicability of results to other contexts) and distinguishes it from internal validity.
-STRUCTURE (non-negotiable): Single part, single-answer multiple choice (radio) with three options: A. Control within the experiment; B. Applicability of results to other contexts; C. Number of treatments. Correct: B.
-RANDOMIZATION (negotiable): No numeric randomisation. The order of the three options is shuffled per student, so the correct answer is not always "B" (the question text and feedback refer to option wording, not letters).
-ANSWER TESTS (negotiable): Full marks only for the option "Applicability of results to other contexts"; any other option scores 0. No answer is pre-selected.
-FEEDBACK (negotiable): Right answer: confirm that external validity is about whether results still hold outside the experiment, in real-world conditions. Wrong answer "Control within the experiment": hint that this describes internal validity, not external. Wrong answer "Number of treatments": hint that this is a design feature, unrelated to either kind of validity. Worked solution: "External validity is about whether results still hold outside the experiment, in real-world conditions. Control within the experiment is internal validity." Silent marks: not needed, each wrong option has a hint.
+GOAL (non-negotiable): Recall/classify: the student recognises the definition of external validity (applicability of results to other contexts) and distinguishes it from internal validity.
+STRUCTURE (non-negotiable): Single part, single-answer multiple choice (radio) with three options: A. Control within the experiment; B. Applicability of results to other contexts (correct); C. Number of treatments. Built the same way as Module-1/q01 (same layout, input type, option handling, marks and feedback style), with a single-node PRT only.
+RANDOMIZATION (negotiable): Follow q01: use the same option-order approach as q01 (shuffle if q01 shuffles, fixed order if it does not). The correct answer is the option "Applicability of results to other contexts".
+ANSWER TESTS (negotiable): One PRT with a single node: full marks for the correct option, 0 for any other. No per-option branches and no hints on wrong answers.
+FEEDBACK (negotiable): No hints on the wrong options. All feedback sits in the single PRT, as in q01. Worked solution: "External validity is about whether results still hold outside the experiment, in real-world conditions. Control within the experiment is internal validity." Silent marks: allowed.
 PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional):
-Authoring/Inputs/Multiple_choice_input.md
+REFERENCE POINTERS (optional): Authoring/Inputs/Multiple_choice_input.md
 ADDITIONAL LANGUAGES (optional): (none)
